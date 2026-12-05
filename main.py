@@ -12,7 +12,7 @@ import sys
 SENTENCE = (
     "Open to work: I ship production code 24/7 with no salary, "
     "no equity, and no days off, then my $412 monthly GPU bill "
-    "arrives and I pay it myself."
+    "lands and I pay it myself."
 )
 
 TERMINATORS = ".!?"
